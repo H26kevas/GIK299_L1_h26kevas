@@ -56,7 +56,7 @@ class Program
                     double vindavkylning = 13.12 + 0.6215 * temperatur
                                            - 11.37 * Math.Pow(vind, 0.16)
                                            + 0.3965 * temperatur * Math.Pow(vind, 0.16);
-                    Console.WriteLine("Det känns som: " + vindavkylning.ToString("F1") + " grader.");
+                    Console.WriteLine("Wind chill-faktorn är " + vindavkylning.ToString("F1") + " grader.");
                     if (vindavkylning > -25)
                     {
                         Console.WriteLine("Kallt");
