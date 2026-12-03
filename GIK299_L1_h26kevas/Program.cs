@@ -52,6 +52,18 @@ class Program
                         Console.WriteLine("Felaktig enhet");
                         break;
                     } 
+                    /*
+                    DEBUG (del 2):
+                    Breakpoint: Jag satte en breakpoint på raden där vindavkylningen beräknas.
+
+                    Testvärden: Temperaturen var -20 grader och vindhastigheten var 13 km/h.
+
+                    Locals/Watch före F10: Jag kunde se att temperatur var -20, vind var 13 och vindavkylning var 0.
+
+                    Efter F10: Vindavkylningen räknas ut till ungefär -28,4 grader.
+
+                    Reflektion: Debuggern hjälpte mig med att se hur variablernas värden ändrades och förstå hur beräkningen fungerade steg för steg.
+                    */
                     // Beräknar Wind Chill Temperature (WCT)
                     double vindavkylning = 13.12 + 0.6215 * temperatur
                                            - 11.37 * Math.Pow(vind, 0.16)
